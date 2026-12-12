@@ -116,6 +116,19 @@ Les données présentées sont une démonstration. Le suivi réel sera disponibl
   <p><small>La proposition devra être validée par l'administrateur avant publication. Ce formulaire de démonstration ne sauvegarde pas encore les données.</small></p>
 </article>
 
+  <form onsubmit="event.preventDefault(); alert('Votre proposition est prête. Elle doit être transmise à l’administrateur pour validation.');">
+    <label for="lessonTitle"><strong>Titre de la leçon :</strong></label>
+    <input type="text" id="lessonTitle" required style="width:100%;padding:10px;margin:8px 0;">
+
+    <label for="lessonContent"><strong>Contenu de la leçon :</strong></label>
+    <textarea id="lessonContent" rows="6" required style="width:100%;padding:10px;margin:8px 0;"></textarea>
+
+    <button type="submit">Soumettre la proposition</button>
+  </form>
+
+  <p><small>La proposition devra être validée par l'administrateur avant publication. Ce formulaire de démonstration ne sauvegarde pas encore les données.</small></p>
+</article>
+
 
 
 <article class="card">
